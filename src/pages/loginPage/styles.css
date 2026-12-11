@@ -1,0 +1,12 @@
+.login { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 24px 16px; background: linear-gradient(180deg, var(--cor-primaria) 0 36%, var(--cor-fundo) 36% 100%); }
+.login__caixa { width: 100%; max-width: 420px; margin: 0 auto; }
+.login__marca { text-align: center; color: #fff; margin-bottom: 20px; }
+.login__logo { width: 68px; height: 68px; margin: 0 auto 10px; border-radius: 50%; display: grid; place-items: center; background: var(--cor-destaque); color: var(--cor-primaria); font-weight: 900; font-size: 1.2rem; }
+.login__marca h1 { font-size: 1.6rem; }
+.login__marca p { opacity: 0.8; font-size: 0.85rem; margin-top: 4px; }
+.login__abas { display: grid; grid-template-columns: 1fr 1fr; background: var(--cor-fundo); padding: 4px; border-radius: 14px; margin-bottom: 18px; }
+.login__aba { padding: 10px; border-radius: 11px; font-weight: 700; color: var(--cor-texto-suave); }
+.login__aba.ativa { background: var(--cor-primaria); color: #fff; }
+.login__rapido { display: grid; gap: 8px; margin-top: 18px; padding-top: 16px; border-top: 1px dashed var(--cor-borda); }
+.login__rapido small { color: var(--cor-texto-suave); text-align: center; font-size: 0.78rem; }
+.login__reset { font-size: 0.78rem; color: var(--cor-texto-suave); text-decoration: underline; text-align: center; padding: 4px; }

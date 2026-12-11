@@ -1,0 +1,8 @@
+.carteiras__titulo { font-size: 1.3rem; margin-bottom: 14px; }
+.carteiras__sub { font-size: 1rem; margin-bottom: 6px; }
+.carteiras__item { display: flex; align-items: center; gap: 12px; padding: 12px 8px; border-radius: 12px; }
+.carteiras__item.atual { background: var(--cor-fundo); }
+.carteiras__avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--cor-destaque); color: var(--cor-primaria); display: grid; place-items: center; font-weight: 800; flex-shrink: 0; }
+.carteiras__info { flex: 1; min-width: 0; }
+.carteiras__info strong { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.carteiras__info small { color: var(--cor-texto-suave); }

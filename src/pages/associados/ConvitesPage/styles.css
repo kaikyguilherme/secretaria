@@ -1,0 +1,6 @@
+.convites__titulo { font-size: 1.3rem; margin-bottom: 4px; }
+.convites__sub { font-size: 1rem; margin-bottom: 6px; }
+.convites__item { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 0; border-bottom: 1px solid var(--cor-borda); }
+.convites__item:last-child { border-bottom: none; }
+.convites__item strong { display: block; }
+.convites__item small { color: var(--cor-texto-suave); }

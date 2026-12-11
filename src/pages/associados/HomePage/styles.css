@@ -1,0 +1,17 @@
+.home__topo { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 18px; }
+.home__topo h1 { font-size: 1.3rem; }
+.home__topo p { margin-top: 8px; }
+.home__sair { width: 40px; height: 40px; border-radius: 50%; background: var(--cor-card); box-shadow: var(--sombra); display: grid; place-items: center; flex-shrink: 0; }
+.home__mensalidade { background: var(--cor-primaria); color: #fff; border-radius: 20px; padding: 22px 20px; margin-bottom: 18px; box-shadow: 0 8px 22px rgba(13, 40, 24, 0.25); }
+.home__mensalidade small { opacity: 0.75; text-transform: uppercase; font-size: 0.72rem; letter-spacing: 0.07em; }
+.home__competencia { font-size: 1.1rem; font-weight: 700; margin-top: 6px; }
+.home__valor { font-size: 2.3rem; font-weight: 800; margin: 2px 0; }
+.home__venc { opacity: 0.8; font-size: 0.9rem; margin-bottom: 16px; }
+.home__atalhos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 18px; }
+.home__atalho { background: var(--cor-card); border-radius: 16px; box-shadow: var(--sombra); padding: 14px 6px; display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 0.78rem; font-weight: 600; text-align: center; color: var(--cor-primaria); }
+.home__atalho svg { background: var(--cor-destaque); padding: 8px; width: 38px; height: 38px; border-radius: 12px; }
+.home__titulo { font-size: 1rem; margin-bottom: 6px; }
+.home__item { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 0; border-bottom: 1px solid var(--cor-borda); }
+.home__item:last-child { border-bottom: none; }
+.home__item strong { display: block; }
+.home__item small { color: var(--cor-texto-suave); }

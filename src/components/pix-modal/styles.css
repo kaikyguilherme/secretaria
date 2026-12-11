@@ -1,0 +1,11 @@
+.pix-modal__topo { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 8px; }
+.pix-modal__topo h2 { font-size: 1.15rem; }
+.pix-modal__topo p { color: var(--cor-texto-suave); font-size: 0.88rem; margin-top: 4px; }
+.pix-modal__fechar { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--cor-fundo); flex-shrink: 0; }
+.pix-modal__valor { text-align: center; font-size: 2rem; font-weight: 800; color: var(--cor-primaria); margin: 8px 0 14px; }
+.pix-modal__qr { display: flex; justify-content: center; padding: 14px; background: #fff; border: 1.5px solid var(--cor-borda); border-radius: 16px; width: fit-content; margin: 0 auto 16px; }
+.pix-modal__codigo { width: 100%; min-height: 76px; margin-top: 6px; padding: 10px; border: 1.5px solid var(--cor-borda); border-radius: 12px; font-family: ui-monospace, monospace; font-size: 0.72rem; color: var(--cor-texto-suave); resize: none; background: var(--cor-fundo); }
+.pix-modal__acoes { display: grid; gap: 10px; margin-top: 12px; }
+.pix-modal__aviso { font-size: 0.75rem; color: var(--cor-texto-suave); text-align: center; margin-top: 10px; }
+.pix-modal__sucesso { text-align: center; padding: 18px 0 4px; }
+.pix-modal__check { width: 72px; height: 72px; margin: 0 auto 14px; border-radius: 50%; display: grid; place-items: center; background: var(--cor-destaque); color: var(--cor-primaria); }
