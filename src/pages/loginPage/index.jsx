@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Navigate, useNavigate } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext';
 import { resetarDadosDemo } from '../../services/api';
+import logo from '../../assets/logo-cmc.png';
 import './styles.css';
 
 const ROTAS = { associado: '/associado', secretaria: '/secretaria' };
@@ -57,7 +58,7 @@ export default function LoginPage() {
     <main className="login">
       <div className="login__caixa">
         <div className="login__marca">
-          <div className="login__logo">CMC</div>
+          <img className="login__logo" src={logo} alt="Logo do Centro Marechal Cantuária" />
           <h1>Clube CMC</h1>
           <p>Centro Marechal Cantuária · 6ª Região Militar</p>
         </div>
