@@ -1,7 +1,14 @@
 .login { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 24px 16px; background: linear-gradient(180deg, var(--cor-primaria) 0 36%, var(--cor-fundo) 36% 100%); }
 .login__caixa { width: 100%; max-width: 420px; margin: 0 auto; }
 .login__marca { text-align: center; color: #fff; margin-bottom: 20px; }
-.login__logo { width: 68px; height: 68px; margin: 0 auto 10px; border-radius: 50%; display: grid; place-items: center; background: var(--cor-destaque); color: var(--cor-primaria); font-weight: 900; font-size: 1.2rem; }
+.login__logo {
+  display: block;
+  height: 120px;        /* altura da logo; aumente ou diminua se quiser */
+  width: auto;         /* a largura se ajusta sozinha, sem achatar */
+  max-width: 100%;
+  margin: 0 auto 12px;
+  object-fit: contain;
+}
 .login__marca h1 { font-size: 1.6rem; }
 .login__marca p { opacity: 0.8; font-size: 0.85rem; margin-top: 4px; }
 .login__abas { display: grid; grid-template-columns: 1fr 1fr; background: var(--cor-fundo); padding: 4px; border-radius: 14px; margin-bottom: 18px; }
