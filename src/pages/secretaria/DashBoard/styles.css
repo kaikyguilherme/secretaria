@@ -13,3 +13,25 @@
 .dash__busca { flex: 1; min-width: 220px; display: flex; align-items: center; gap: 8px; padding: 0 12px; border: 1.5px solid var(--cor-borda); border-radius: 12px; background: #fff; color: var(--cor-texto-suave); }
 .dash__busca input { flex: 1; height: 42px; border: none; outline: none; background: transparent; color: var(--cor-texto); }
 .dash__status { display: flex; gap: 6px; }
+
+/* Abas Visão mensal / Caixa diário */
+.dash__abas { display: flex; gap: 6px; background: var(--cor-card); padding: 4px; border-radius: 14px; box-shadow: var(--sombra); width: fit-content; max-width: 100%; margin-bottom: 16px; }
+.dash__aba { padding: 10px 18px; border-radius: 11px; font-weight: 700; color: var(--cor-texto-suave); white-space: nowrap; }
+.dash__aba.ativa { background: var(--cor-primaria); color: #fff; }
+
+/* Consulta rápida */
+.busca-rapida { margin-bottom: 16px; }
+.busca-rapida__campo { display: flex; align-items: center; gap: 10px; padding: 0 14px; border: 1.5px solid var(--cor-borda); border-radius: 12px; background: #fff; color: var(--cor-texto-suave); }
+.busca-rapida__campo input { flex: 1; height: 48px; border: none; outline: none; background: transparent; color: var(--cor-texto); font-size: 1rem; }
+.busca-rapida__lista { list-style: none; }
+.busca-rapida__lista li { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 12px 0; border-bottom: 1px solid var(--cor-borda); }
+.busca-rapida__lista li:last-child { border-bottom: none; }
+.busca-rapida__info { flex: 1; min-width: 200px; }
+.busca-rapida__info strong { display: block; }
+.busca-rapida__info small { color: var(--cor-texto-suave); }
+
+/* Caixa diário */
+.caixa__status { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.caixa__filtros { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+.caixa__data { height: 38px; padding: 0 10px; border: 1.5px solid var(--cor-borda); border-radius: 10px; background: #fff; }
+.dash__modal-acoes { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
